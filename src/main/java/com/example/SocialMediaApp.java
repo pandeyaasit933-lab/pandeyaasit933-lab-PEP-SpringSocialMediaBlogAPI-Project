@@ -13,7 +13,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SocialMediaApp {
     /**
      * Runs the application
-     * 
+     *
      * @param args The arguments of the program.
      * @throws InterruptedException
      */
